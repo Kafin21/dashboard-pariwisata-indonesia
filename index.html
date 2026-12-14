@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Analisis Destinasi Pariwisata Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+</head>
+<body>
+    <header class="dashboard-header">
+        <div class="container">
+            <h1>Dashboard Analisis Destinasi Pariwisata Indonesia</h1>
+            <p>Visualisasi persebaran destinasi, kategori wisata, dan rata-rata harga tiket berdasarkan data Kaggle</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="kpi-grid">
+            <div class="kpi-card">
+                <span class="kpi-title">Total Destinasi</span>
+                <h2 class="kpi-value" id="totalDestinations">-</h2>
+            </div>
+            <div class="kpi-card">
+                <span class="kpi-title">Kota Tercakup</span>
+                <h2 class="kpi-value" id="totalCities">-</h2>
+            </div>
+            <div class="kpi-card">
+                <span class="kpi-title">Rata-Rata Rating</span>
+                <h2 class="kpi-value" id="avgRating">-</h2>
+            </div>
+        </section>
+
+        <section class="charts-grid">
+            <div class="chart-card">
+                <div class="chart-header">
+                    <h3>Jumlah Destinasi per Kota</h3>
+                    <span class="badge">Bar Chart</span>
+                </div>
+                <div class="chart-container">
+                    <canvas id="cityBarChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-card">
+                <div class="chart-header">
+                    <h3>Proporsi Kategori Wisata</h3>
+                    <span class="badge">Pie Chart</span>
+                </div>
+                <div class="chart-container">
+                    <canvas id="categoryPieChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-card full-width">
+                <div class="chart-header">
+                    <h3>Rata-Rata Harga Tiket Masuk per Kategori (Rp)</h3>
+                    <span class="badge">Line Chart</span>
+                </div>
+                <div class="chart-container">
+                    <canvas id="priceLineChart"></canvas>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
