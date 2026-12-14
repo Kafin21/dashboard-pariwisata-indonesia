@@ -14,4 +14,4 @@
 3. **Rata-Rata Harga Tiket Masuk per Kategori (Line Chart):** Memperlihatkan perbedaan rata-rata biaya tiket masuk antar kategori wisata.
 
 ## 4. Link Deployment Aplikasi
-- **URL Vercel:** [Akan diisi setelah proses deploy ke Vercel selesai]
+- **URL Vercel:** [[Akan diisi setelah proses deploy ke Vercel selesai](https://dashboard-pariwisata-indonesia.vercel.app/)]
